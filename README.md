@@ -1,8 +1,5 @@
 ## Hi, I'm Pedro Kelvin!
 
-- 
-# Hi, I'm Pedro Kelvin
-
 **Backend & AI Engineer** building APIs and LLM agents in TypeScript and Node.js since 2023.
 
 - At work, I co-built an AI agent that answers business questions over company data through tool calling with 9 tools, live for 2 client companies, on a provider-agnostic layer that runs on OpenAI or Gemini.
@@ -35,8 +32,7 @@ Most of my production work lives in private company repositories. The pinned rep
 ## 
 
 <div>
-  <a href="https://instagram.com/KelvinPezarini" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:pedrokelvin08601@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://portfolio-pk-mauve.vercel.app" target="_blank"><img src="https://shields.io" target="_blank"></a>
+  <a href="mailto:pedrokelvin08601@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/pedro-kelvin/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
-[LinkedIn](https://www.linkedin.com/in/pedro-kelvin) · [Portfolio](https://portfolio-pk-mauve.vercel.app) · pedrokelvin08601@gmail.com

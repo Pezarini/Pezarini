@@ -10,8 +10,8 @@
 
 Most of my production work lives in private company repositories. The pinned repositories here are personal projects.
 
-**Projects:**:
-- [**InterviewAI**](LINK): AI interview-prep SaaS. RAG over a candidate's experience matched to a job description, LLM-as-judge evals in CI, per-session cost tracking. NestJS, PostgreSQL, pgvector, OpenAI. [Live](LINK-DA-DEMO)
+**Projects:**
+- [**InterviewAI**](LINK): AI interview-prep SaaS. RAG over a candidate's experience matched to a job description, LLM-as-judge evals in CI, per-session cost tracking. NestJS, PostgreSQL, pgvector, OpenAI.
 
 ## 
 
